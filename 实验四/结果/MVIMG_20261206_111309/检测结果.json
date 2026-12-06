@@ -1,0 +1,150 @@
+{
+  "image": "MVIMG_20261206_111309.jpg",
+  "original_size": [
+    4096,
+    3072
+  ],
+  "model": "yolo11s.pt",
+  "training_data": "COCO",
+  "coco_class": "bicycle",
+  "confidence_threshold": 0.2,
+  "blue_threshold": 0.014,
+  "full_bicycle_candidates": 18,
+  "full_blue_bicycle_count": 13,
+  "tile_bicycle_candidates": 24,
+  "final_count": 12,
+  "detections": [
+    {
+      "xyxy_original": [
+        1846,
+        1358,
+        2077,
+        1913
+      ],
+      "confidence": 0.88359,
+      "blue_fraction": 0.10693,
+      "source": "tile_0_1167"
+    },
+    {
+      "xyxy_original": [
+        1022,
+        1353,
+        1315,
+        1925
+      ],
+      "confidence": 0.87255,
+      "blue_fraction": 0.13817,
+      "source": "tile_0_1167"
+    },
+    {
+      "xyxy_original": [
+        2421,
+        1341,
+        2699,
+        1915
+      ],
+      "confidence": 0.84775,
+      "blue_fraction": 0.13606,
+      "source": "tile_1556_1167"
+    },
+    {
+      "xyxy_original": [
+        1381,
+        1332,
+        1631,
+        1925
+      ],
+      "confidence": 0.80346,
+      "blue_fraction": 0.12064,
+      "source": "tile_0_1167"
+    },
+    {
+      "xyxy_original": [
+        3312,
+        1498,
+        3547,
+        1914
+      ],
+      "confidence": 0.79903,
+      "blue_fraction": 0.1495,
+      "source": "tile_1556_1167"
+    },
+    {
+      "xyxy_original": [
+        1243,
+        1347,
+        1473,
+        1924
+      ],
+      "confidence": 0.76647,
+      "blue_fraction": 0.15012,
+      "source": "tile_0_1167"
+    },
+    {
+      "xyxy_original": [
+        1541,
+        1354,
+        1780,
+        1900
+      ],
+      "confidence": 0.72685,
+      "blue_fraction": 0.11344,
+      "source": "tile_0_0"
+    },
+    {
+      "xyxy_original": [
+        1678,
+        1355,
+        1906,
+        1917
+      ],
+      "confidence": 0.71768,
+      "blue_fraction": 0.14661,
+      "source": "tile_1556_1167"
+    },
+    {
+      "xyxy_original": [
+        2571,
+        1364,
+        2869,
+        1901
+      ],
+      "confidence": 0.70535,
+      "blue_fraction": 0.20655,
+      "source": "tile_1556_0"
+    },
+    {
+      "xyxy_original": [
+        2729,
+        1423,
+        3028,
+        1911
+      ],
+      "confidence": 0.63491,
+      "blue_fraction": 0.23962,
+      "source": "tile_1556_1167"
+    },
+    {
+      "xyxy_original": [
+        3112,
+        1382,
+        3369,
+        1913
+      ],
+      "confidence": 0.61846,
+      "blue_fraction": 0.18105,
+      "source": "tile_1556_1167"
+    },
+    {
+      "xyxy_original": [
+        2872,
+        1393,
+        3195,
+        1911
+      ],
+      "confidence": 0.57141,
+      "blue_fraction": 0.22653,
+      "source": "tile_1556_1167"
+    }
+  ]
+}

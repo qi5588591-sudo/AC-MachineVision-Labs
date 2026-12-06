@@ -1,0 +1,62 @@
+{
+  "image": "MVIMG_20261206_112611.jpg",
+  "original_size": [
+    4096,
+    3072
+  ],
+  "model": "yolo11s.pt",
+  "training_data": "COCO",
+  "coco_class": "bicycle",
+  "confidence_threshold": 0.2,
+  "blue_threshold": 0.014,
+  "full_bicycle_candidates": 2,
+  "full_blue_bicycle_count": 1,
+  "tile_bicycle_candidates": 6,
+  "final_count": 4,
+  "detections": [
+    {
+      "xyxy_original": [
+        1174,
+        177,
+        3045,
+        2048
+      ],
+      "confidence": 0.9079,
+      "blue_fraction": 0.10086,
+      "source": "full"
+    },
+    {
+      "xyxy_original": [
+        3915,
+        704,
+        4007,
+        904
+      ],
+      "confidence": 0.44909,
+      "blue_fraction": 0.17777,
+      "source": "tile_1556_0"
+    },
+    {
+      "xyxy_original": [
+        3829,
+        706,
+        3947,
+        906
+      ],
+      "confidence": 0.4292,
+      "blue_fraction": 0.1289,
+      "source": "tile_1556_0"
+    },
+    {
+      "xyxy_original": [
+        3985,
+        714,
+        4096,
+        903
+      ],
+      "confidence": 0.2255,
+      "blue_fraction": 0.17513,
+      "source": "tile_1556_0"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "image": "MVIMG_20261206_111605.jpg",
+  "original_size": [
+    4096,
+    3072
+  ],
+  "model": "yolo11s.pt",
+  "training_data": "COCO",
+  "coco_class": "bicycle",
+  "confidence_threshold": 0.2,
+  "blue_threshold": 0.014,
+  "full_bicycle_candidates": 10,
+  "full_blue_bicycle_count": 6,
+  "tile_bicycle_candidates": 14,
+  "final_count": 6,
+  "detections": [
+    {
+      "xyxy_original": [
+        2158,
+        1412,
+        3423,
+        2192
+      ],
+      "confidence": 0.78869,
+      "blue_fraction": 0.26817,
+      "source": "full"
+    },
+    {
+      "xyxy_original": [
+        858,
+        1413,
+        1920,
+        2066
+      ],
+      "confidence": 0.78155,
+      "blue_fraction": 0.28637,
+      "source": "full"
+    },
+    {
+      "xyxy_original": [
+        1518,
+        1227,
+        2141,
+        1706
+      ],
+      "confidence": 0.51772,
+      "blue_fraction": 0.27612,
+      "source": "tile_0_1167"
+    },
+    {
+      "xyxy_original": [
+        666,
+        1304,
+        1177,
+        1793
+      ],
+      "confidence": 0.50413,
+      "blue_fraction": 0.05303,
+      "source": "tile_0_1167"
+    },
+    {
+      "xyxy_original": [
+        1410,
+        1412,
+        2021,
+        1878
+      ],
+      "confidence": 0.34532,
+      "blue_fraction": 0.46255,
+      "source": "full"
+    },
+    {
+      "xyxy_original": [
+        1726,
+        1376,
+        2073,
+        1767
+      ],
+      "confidence": 0.23367,
+      "blue_fraction": 0.44887,
+      "source": "full"
+    }
+  ]
+}

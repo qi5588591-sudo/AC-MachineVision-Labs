@@ -1,0 +1,29 @@
+{
+  "image": "MVIMG_20261206_112603.jpg",
+  "original_size": [
+    4096,
+    3072
+  ],
+  "model": "yolo11s.pt",
+  "training_data": "COCO",
+  "coco_class": "bicycle",
+  "confidence_threshold": 0.2,
+  "blue_threshold": 0.014,
+  "full_bicycle_candidates": 2,
+  "full_blue_bicycle_count": 1,
+  "tile_bicycle_candidates": 3,
+  "final_count": 1,
+  "detections": [
+    {
+      "xyxy_original": [
+        1246,
+        562,
+        3133,
+        1979
+      ],
+      "confidence": 0.93047,
+      "blue_fraction": 0.12802,
+      "source": "full"
+    }
+  ]
+}

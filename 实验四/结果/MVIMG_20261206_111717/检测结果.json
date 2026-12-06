@@ -1,0 +1,106 @@
+{
+  "image": "MVIMG_20261206_111717.jpg",
+  "original_size": [
+    4096,
+    3072
+  ],
+  "model": "yolo11s.pt",
+  "training_data": "COCO",
+  "coco_class": "bicycle",
+  "confidence_threshold": 0.2,
+  "blue_threshold": 0.014,
+  "full_bicycle_candidates": 7,
+  "full_blue_bicycle_count": 4,
+  "tile_bicycle_candidates": 12,
+  "final_count": 8,
+  "detections": [
+    {
+      "xyxy_original": [
+        640,
+        147,
+        2721,
+        2179
+      ],
+      "confidence": 0.82268,
+      "blue_fraction": 0.04205,
+      "source": "full"
+    },
+    {
+      "xyxy_original": [
+        1005,
+        0,
+        1385,
+        272
+      ],
+      "confidence": 0.69209,
+      "blue_fraction": 0.26563,
+      "source": "full"
+    },
+    {
+      "xyxy_original": [
+        142,
+        0,
+        698,
+        227
+      ],
+      "confidence": 0.48655,
+      "blue_fraction": 0.27031,
+      "source": "tile_0_0"
+    },
+    {
+      "xyxy_original": [
+        517,
+        0,
+        932,
+        205
+      ],
+      "confidence": 0.42327,
+      "blue_fraction": 0.1941,
+      "source": "tile_0_0"
+    },
+    {
+      "xyxy_original": [
+        128,
+        2,
+        427,
+        228
+      ],
+      "confidence": 0.3528,
+      "blue_fraction": 0.32421,
+      "source": "full"
+    },
+    {
+      "xyxy_original": [
+        892,
+        1,
+        1040,
+        235
+      ],
+      "confidence": 0.31949,
+      "blue_fraction": 0.29712,
+      "source": "tile_0_0"
+    },
+    {
+      "xyxy_original": [
+        0,
+        1,
+        180,
+        196
+      ],
+      "confidence": 0.29173,
+      "blue_fraction": 0.26823,
+      "source": "tile_0_0"
+    },
+    {
+      "xyxy_original": [
+        1000,
+        4,
+        1168,
+        271
+      ],
+      "confidence": 0.27116,
+      "blue_fraction": 0.37335,
+      "source": "tile_0_0"
+    }
+  ]
+}

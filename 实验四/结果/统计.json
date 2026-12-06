@@ -1,0 +1,98 @@
+[
+  {
+    "image": "MVIMG_20261206_111309.jpg",
+    "original_size": [
+      4096,
+      3072
+    ],
+    "model": "yolo11s.pt",
+    "training_data": "COCO",
+    "coco_class": "bicycle",
+    "confidence_threshold": 0.2,
+    "blue_threshold": 0.014,
+    "full_bicycle_candidates": 18,
+    "full_blue_bicycle_count": 13,
+    "tile_bicycle_candidates": 24,
+    "final_count": 12
+  },
+  {
+    "image": "MVIMG_20261206_111605.jpg",
+    "original_size": [
+      4096,
+      3072
+    ],
+    "model": "yolo11s.pt",
+    "training_data": "COCO",
+    "coco_class": "bicycle",
+    "confidence_threshold": 0.2,
+    "blue_threshold": 0.014,
+    "full_bicycle_candidates": 10,
+    "full_blue_bicycle_count": 6,
+    "tile_bicycle_candidates": 14,
+    "final_count": 6
+  },
+  {
+    "image": "MVIMG_20261206_111717.jpg",
+    "original_size": [
+      4096,
+      3072
+    ],
+    "model": "yolo11s.pt",
+    "training_data": "COCO",
+    "coco_class": "bicycle",
+    "confidence_threshold": 0.2,
+    "blue_threshold": 0.014,
+    "full_bicycle_candidates": 7,
+    "full_blue_bicycle_count": 4,
+    "tile_bicycle_candidates": 12,
+    "final_count": 8
+  },
+  {
+    "image": "MVIMG_20261206_112126.jpg",
+    "original_size": [
+      4096,
+      3072
+    ],
+    "model": "yolo11s.pt",
+    "training_data": "COCO",
+    "coco_class": "bicycle",
+    "confidence_threshold": 0.2,
+    "blue_threshold": 0.014,
+    "full_bicycle_candidates": 3,
+    "full_blue_bicycle_count": 3,
+    "tile_bicycle_candidates": 3,
+    "final_count": 3
+  },
+  {
+    "image": "MVIMG_20261206_112603.jpg",
+    "original_size": [
+      4096,
+      3072
+    ],
+    "model": "yolo11s.pt",
+    "training_data": "COCO",
+    "coco_class": "bicycle",
+    "confidence_threshold": 0.2,
+    "blue_threshold": 0.014,
+    "full_bicycle_candidates": 2,
+    "full_blue_bicycle_count": 1,
+    "tile_bicycle_candidates": 3,
+    "final_count": 1
+  },
+  {
+    "image": "MVIMG_20261206_112611.jpg",
+    "original_size": [
+      4096,
+      3072
+    ],
+    "model": "yolo11s.pt",
+    "training_data": "COCO",
+    "coco_class": "bicycle",
+    "confidence_threshold": 0.2,
+    "blue_threshold": 0.014,
+    "full_bicycle_candidates": 2,
+    "full_blue_bicycle_count": 1,
+    "tile_bicycle_candidates": 6,
+    "final_count": 4
+  }
+]
