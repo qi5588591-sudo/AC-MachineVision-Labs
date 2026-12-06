@@ -1,0 +1,128 @@
+{
+  "image": "MVIMG_20261206_121054.jpg",
+  "student_id": "2024218468",
+  "single_view_cnn": "2024213463",
+  "multi_view_cnn": "2024213468",
+  "digits": [
+    {
+      "digit": 2,
+      "cnn_digit": 2,
+      "cnn_probability_for_selected_digit": 0.9553298354148865,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        453,
+        916,
+        712,
+        1295
+      ]
+    },
+    {
+      "digit": 0,
+      "cnn_digit": 0,
+      "cnn_probability_for_selected_digit": 0.9978199005126953,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        771,
+        906,
+        1011,
+        1252
+      ]
+    },
+    {
+      "digit": 2,
+      "cnn_digit": 2,
+      "cnn_probability_for_selected_digit": 0.825681209564209,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        1075,
+        886,
+        1288,
+        1229
+      ]
+    },
+    {
+      "digit": 4,
+      "cnn_digit": 4,
+      "cnn_probability_for_selected_digit": 0.9171380996704102,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        1370,
+        832,
+        1572,
+        1318
+      ]
+    },
+    {
+      "digit": 2,
+      "cnn_digit": 2,
+      "cnn_probability_for_selected_digit": 0.9797549247741699,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        1720,
+        911,
+        1966,
+        1221
+      ]
+    },
+    {
+      "digit": 1,
+      "cnn_digit": 1,
+      "cnn_probability_for_selected_digit": 0.994483470916748,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        2028,
+        922,
+        2102,
+        1257
+      ]
+    },
+    {
+      "digit": 8,
+      "cnn_digit": 3,
+      "cnn_probability_for_selected_digit": 0.1681358367204666,
+      "shape_cue_changed_label": true,
+      "xyxy_original": [
+        2281,
+        865,
+        2519,
+        1236
+      ]
+    },
+    {
+      "digit": 4,
+      "cnn_digit": 4,
+      "cnn_probability_for_selected_digit": 0.9951078295707703,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        2627,
+        829,
+        2844,
+        1196
+      ]
+    },
+    {
+      "digit": 6,
+      "cnn_digit": 6,
+      "cnn_probability_for_selected_digit": 0.8203393816947937,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        3021,
+        778,
+        3231,
+        1234
+      ]
+    },
+    {
+      "digit": 8,
+      "cnn_digit": 8,
+      "cnn_probability_for_selected_digit": 0.4287428855895996,
+      "shape_cue_changed_label": false,
+      "xyxy_original": [
+        3287,
+        873,
+        3535,
+        1249
+      ]
+    }
+  ]
+}

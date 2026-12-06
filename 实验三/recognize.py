@@ -143,6 +143,32 @@ def mnist_patch(binary):
     return cv2.warpAffine(patch, np.float32([[1, 0, dx], [0, 1, dy]]), (28, 28))
 
 
+def classify(model, patches):
+    # An average over small tilts reduces sensitivity to pen slant.
+    variants = [patches]
+    for angle in (-15, 15):
+        rotation = cv2.getRotationMatrix2D((13.5, 13.5), angle, 1)
+        variants.append(np.stack([cv2.warpAffine(p, rotation, (28, 28)) for p in patches]))
+    batch = np.concatenate(variants)
+    tensor = (torch.from_numpy(batch[:, None]).float() / 255 - MEAN) / STD
+    with torch.inference_mode():
+        predictions = model(tensor).softmax(1).numpy().reshape(len(variants), len(patches), 10)
+    cnn = predictions.mean(axis=0)
+    scores = cnn.copy()
+    # An enclosed lower loop favors an open-top 8 when the CNN favors 3.
+    # Restrict this shape cue to the 3/8 ambiguity to retain 0, 6 and 9.
+    for patch, votes, adjusted in zip(patches, cnn, scores):
+        if votes.argmax() != 3 or votes[8] < votes[3] / 4:
+            continue
+        background = (patch < 80).astype(np.uint8)
+        _, _, stats, centers = cv2.connectedComponentsWithStats(background)
+        for (x, y, width, height, area), (_, cy) in zip(stats[1:], centers[1:]):
+            if x > 0 and y > 0 and x + width < 28 and y + height < 28 and area >= 8 and cy >= 14:
+                adjusted[8] *= 4
+                break
+    return predictions[0], cnn, scores.argmax(axis=1)
+
+
 def recognize(path, model):
     with Image.open(path) as image:
         rgb = np.asarray(ImageOps.exif_transpose(image).convert("RGB"))
@@ -153,10 +179,7 @@ def recognize(path, model):
     if not boxes:
         raise ValueError(f"No handwritten digits segmented in {path.name}")
     patches = np.stack([mnist_patch(frame[y1:y2, x1:x2]) for x1, y1, x2, y2 in boxes])
-    tensor = (torch.from_numpy(patches[:, None]).float() / 255 - MEAN) / STD
-    with torch.inference_mode():
-        probabilities = model(tensor).softmax(1).numpy()
-    digits = probabilities.argmax(axis=1)
+    single_view, probabilities, digits = classify(model, patches)
     output = RESULTS / path.stem
     output.mkdir(parents=True, exist_ok=True)
     preview = working.copy()
@@ -166,11 +189,22 @@ def recognize(path, model):
         cv2.rectangle(preview, (x1, y1), (x2, y2), (0, 230, 135), 3)
         cv2.putText(preview, str(label), (x1, y1 - 9), cv2.FONT_HERSHEY_SIMPLEX,
                     0.85, (0, 230, 135), 2, cv2.LINE_AA)
-        records.append({"digit": label, "confidence": float(probabilities[i, label]),
-                        "xyxy_original": [round(value / scale) for value in (x1, y1, x2, y2)]})
+        records.append({
+            "digit": label,
+            "cnn_digit": int(probabilities[i].argmax()),
+            "cnn_probability_for_selected_digit": float(probabilities[i, label]),
+            "shape_cue_changed_label": bool(label != probabilities[i].argmax()),
+            "xyxy_original": [round(value / scale) for value in (x1, y1, x2, y2)],
+        })
     sequence = "".join(str(digit) for digit in digits)
-    payload = {"image": path.name, "student_id": sequence, "digits": records}
-    (output / "识别结果.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    payload = {
+        "image": path.name,
+        "student_id": sequence,
+        "single_view_cnn": "".join(str(digit) for digit in single_view.argmax(axis=1)),
+        "multi_view_cnn": "".join(str(digit) for digit in probabilities.argmax(axis=1)),
+        "digits": records,
+    }
+    (output / "识别结果.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     (output / "学号.txt").write_text(sequence + "\n", encoding="utf-8")
     Image.fromarray(frame).save(output / "二值图.png")
     Image.fromarray(preview).save(output / "分割与识别.jpg", quality=92)
@@ -188,6 +222,8 @@ def main():
     parser.add_argument("--epochs", type=int, default=5)
     parser.add_argument("--images", type=Path, default=ROOT / "图片")
     args = parser.parse_args()
+    if args.epochs < 1:
+        parser.error("--epochs must be positive")
     torch.set_num_threads(4)
     if args.train or args.train_only:
         train(args.epochs)
