@@ -1,0 +1,50 @@
+[
+  {
+    "image": "MVIMG_20261206_110443.jpg",
+    "width": 4096,
+    "height": 3072,
+    "mean_sobel_magnitude": 25.804,
+    "mean_given_kernel_magnitude": 15.43,
+    "most_frequent_lbp_code": 255
+  },
+  {
+    "image": "MVIMG_20261206_110450.jpg",
+    "width": 4096,
+    "height": 3072,
+    "mean_sobel_magnitude": 35.779,
+    "mean_given_kernel_magnitude": 21.229,
+    "most_frequent_lbp_code": 255
+  },
+  {
+    "image": "MVIMG_20261206_110934.jpg",
+    "width": 4096,
+    "height": 3072,
+    "mean_sobel_magnitude": 22.299,
+    "mean_given_kernel_magnitude": 10.703,
+    "most_frequent_lbp_code": 255
+  },
+  {
+    "image": "MVIMG_20261206_110938.jpg",
+    "width": 4096,
+    "height": 3072,
+    "mean_sobel_magnitude": 25.248,
+    "mean_given_kernel_magnitude": 12.148,
+    "most_frequent_lbp_code": 255
+  },
+  {
+    "image": "MVIMG_20261206_111000.jpg",
+    "width": 4096,
+    "height": 3072,
+    "mean_sobel_magnitude": 44.385,
+    "mean_given_kernel_magnitude": 26.56,
+    "most_frequent_lbp_code": 255
+  },
+  {
+    "image": "MVIMG_20261206_112418.jpg",
+    "width": 3072,
+    "height": 4096,
+    "mean_sobel_magnitude": 45.74,
+    "mean_given_kernel_magnitude": 29.536,
+    "most_frequent_lbp_code": 195
+  }
+]
