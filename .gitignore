@@ -1,6 +1,4 @@
-# Local course materials and photos
-/*.pptx
-**/图片/
+# Generated experiment outputs
 **/结果/
 
 __pycache__/
