@@ -1,0 +1,71 @@
+{
+  "image": "MVIMG_20261206_111818.jpg",
+  "original_size": [
+    4096,
+    3072
+  ],
+  "working_size": [
+    1280,
+    960
+  ],
+  "first_road_row_working": 445,
+  "hough_candidates": {
+    "left_white": 90,
+    "right_white": 108,
+    "center_yellow": 20
+  },
+  "segments": [
+    {
+      "type": "left_white",
+      "endpoints_original_xy": [
+        [
+          2086,
+          1424
+        ],
+        [
+          0,
+          2131
+        ]
+      ]
+    },
+    {
+      "type": "right_white",
+      "endpoints_original_xy": [
+        [
+          2189,
+          1424
+        ],
+        [
+          3840,
+          3069
+        ]
+      ]
+    },
+    {
+      "type": "center_yellow",
+      "endpoints_original_xy": [
+        [
+          1603,
+          1792
+        ],
+        [
+          1507,
+          1872
+        ]
+      ]
+    },
+    {
+      "type": "center_yellow",
+      "endpoints_original_xy": [
+        [
+          1075,
+          2243
+        ],
+        [
+          109,
+          3069
+        ]
+      ]
+    }
+  ]
+}
